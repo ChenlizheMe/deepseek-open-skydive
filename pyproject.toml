@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepseek-open-skydive"
+version = "1.0.0"
+description = "Voice-driven, tray-only desktop assistant for DeepSeek"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "numpy>=2.1,<3",
+    "opencv-python-headless>=4.11,<5",
+    "pywin32>=306; sys_platform == 'win32'",
+    "comtypes>=1.5,<2; sys_platform == 'win32'",
+    "uiautomation>=2.0.20,<3; sys_platform == 'win32'",
+    "PySide6-Essentials>=6.9,<7",
+    "qasync>=0.28,<0.29",
+    "keyring>=25.6,<26",
+    "httpx>=0.28,<1",
+    "sounddevice>=0.5.2,<0.6",
+    "miniaudio>=1.73,<2; sys_platform == 'win32'",
+    "pynput>=1.8,<2",
+    "pyobjc-framework-Cocoa>=10; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+docs = ["Pillow>=11,<13"]
+dev = ["playwright>=1.53,<2", "Nuitka>=4.4,<5", "ordered-set", "zstandard", "ruff>=0.11"]
+
+[project.gui-scripts]
+deepseek-open-skydive = "skydive.__main__:main"
+
+[tool.setuptools]
+packages = ["skydive"]
+
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

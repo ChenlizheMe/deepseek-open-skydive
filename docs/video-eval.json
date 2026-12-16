@@ -1,0 +1,460 @@
+[
+  {
+    "id": 1,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 1,
+    "method": "adaptive",
+    "times": [
+      0.083,
+      0.417,
+      0.75,
+      1.333,
+      1.917,
+      2.5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 2,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 2,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      2.0
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 3,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": false
+  },
+  {
+    "id": 3,
+    "method": "adaptive",
+    "times": [
+      0.167,
+      1.0,
+      2.25,
+      3.667,
+      4.75,
+      5.75
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": false
+  },
+  {
+    "id": 4,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 4,
+    "method": "adaptive",
+    "times": [
+      2.75,
+      3.5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 5,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 5,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      0.5,
+      1.0,
+      3.417
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 6,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 6,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      4.0
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 7,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": false
+  },
+  {
+    "id": 7,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      1.25,
+      2.833,
+      4.417
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 8,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 8,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      1.25,
+      2.833,
+      4.417,
+      5.917
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 9,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 9,
+    "method": "adaptive",
+    "times": [
+      0.167,
+      1.0,
+      1.833,
+      3.417,
+      4.583,
+      5.833
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 10,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 10,
+    "method": "adaptive",
+    "times": [
+      0.167,
+      1.0,
+      1.833,
+      3.417,
+      4.583,
+      5.833
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": false
+  },
+  {
+    "id": 11,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 11,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      1.5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 12,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 12,
+    "method": "adaptive",
+    "times": [
+      0.083,
+      0.667,
+      1.167,
+      2.25,
+      3.083,
+      3.917
+    ],
+    "covered": false,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 13,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": false,
+    "answer": -1,
+    "correct": false
+  },
+  {
+    "id": 13,
+    "method": "adaptive",
+    "times": [
+      0.167,
+      1.167,
+      2.25,
+      2.75,
+      4.167,
+      5.583
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 14,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 14,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      0.917,
+      1.833,
+      2.75,
+      3.667,
+      4.5
+    ],
+    "covered": true,
+    "answer": 2,
+    "correct": true
+  },
+  {
+    "id": 15,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": false,
+    "answer": -1,
+    "correct": false
+  },
+  {
+    "id": 15,
+    "method": "adaptive",
+    "times": [
+      0.167,
+      2.0,
+      2.917,
+      3.917,
+      4.917,
+      5.833
+    ],
+    "covered": true,
+    "answer": 1,
+    "correct": true
+  },
+  {
+    "id": 16,
+    "method": "video_tool",
+    "times": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  },
+  {
+    "id": 16,
+    "method": "adaptive",
+    "times": [
+      0.0,
+      3.0
+    ],
+    "covered": true,
+    "answer": 0,
+    "correct": true
+  }
+]
